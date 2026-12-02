@@ -1,0 +1,9 @@
+body { margin: 0; background: #F6F0E6; color: #4A3B2C; font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+main { width: min(680px, 90vw); margin: 0 auto; padding: 8vh 0 64px; }
+h1, h2 { font-family: Georgia, "Iowan Old Style", serif; font-weight: 400; }
+h1 { font-size: 34px; margin: 0 0 8px; }
+h2 { font-size: 21px; margin: 32px 0 8px; }
+a { color: #A0714F; }
+.muted { color: #8C7A66; }
+code { background: #FFFBF4; border: 1px solid #D9CBB8; border-radius: 4px; padding: 0 4px; font-size: 14px; }
+li { margin-bottom: 8px; }
