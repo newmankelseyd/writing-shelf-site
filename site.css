@@ -7,3 +7,5 @@ a { color: #A0714F; }
 .muted { color: #8C7A66; }
 code { background: #FFFBF4; border: 1px solid #D9CBB8; border-radius: 4px; padding: 0 4px; font-size: 14px; }
 li { margin-bottom: 8px; }
+
+body { text-transform: lowercase; }
